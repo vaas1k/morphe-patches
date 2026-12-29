@@ -33,5 +33,31 @@ https://raw.githubusercontent.com/vaas1k/morphe-patches/main/patches-bundle.json
 Готовый бандл создаётся в `patches/build/libs/patches-<version>.mpp`, список патчей обновляется в `patches-list.json`.
 
 <!-- AV_SCAN_START -->
-Отчёт антивирусной проверки Jotti появится здесь автоматически после релиза.
+[![Jotti AV: 0/14 угроз](https://img.shields.io/badge/Jotti%20AV-0%2F14%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7-brightgreen?style=flat-square)](https://virusscan.jotti.org/ru-RU/filescanjob/064xobe9a5)
+
+| Файл | Релиз | Результат | Дата проверки | SHA-256 | Отчёт |
+|---|---|---|---|---|---|
+| `patches-1.0.0.mpp` | `v1.0.0` | Чисто (`0/14` угроз) | 29 декабря 2026 г. в 15:27:44 GMT+1 | `62a3935a28097c83ab578217dc9702b9dfabe5116d8676b8261301d259206ee1` | [Открыть отчёт на Jotti ↗](https://virusscan.jotti.org/ru-RU/filescanjob/064xobe9a5) |
+
+<details>
+<summary>Подробные результаты (14 антивирусов)</summary>
+
+| Антивирус | Базы | Вердикт |
+|---|---|---|
+| Avast | 29 дек. 2026 г. | Чисто |
+| BitDefender | 29 дек. 2026 г. | Чисто |
+| ClamAV | 29 дек. 2026 г. | Чисто |
+| Cyren | 29 дек. 2026 г. | Чисто |
+| Dr. Web | 29 дек. 2026 г. | Чисто |
+| eScan | 29 дек. 2026 г. | Чисто |
+| Fortinet | 29 дек. 2026 г. | Чисто |
+| G DATA | 29 дек. 2026 г. | Чисто |
+| Ikarus | 29 дек. 2026 г. | Чисто |
+| K7 AV | 29 дек. 2026 г. | Чисто |
+| Kaspersky | 29 дек. 2026 г. | Чисто |
+| Trend Micro | 27 дек. 2026 г. | Чисто |
+| VBA32 | 27 дек. 2026 г. | Чисто |
+| ZXCore | 29 дек. 2026 г. | Чисто |
+
+</details>
 <!-- AV_SCAN_END -->
