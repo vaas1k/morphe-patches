@@ -33,31 +33,31 @@ https://raw.githubusercontent.com/vaas1k/morphe-patches/main/patches-bundle.json
 Готовый бандл создаётся в `patches/build/libs/patches-<version>.mpp`, список патчей обновляется в `patches-list.json`.
 
 <!-- AV_SCAN_START -->
-[![Jotti AV: 0/14 угроз](https://img.shields.io/badge/Jotti%20AV-0%2F14%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7-brightgreen?style=flat-square)](https://virusscan.jotti.org/ru-RU/filescanjob/064xobe9a5)
+[![Jotti AV: 0/14 угроз](https://img.shields.io/badge/Jotti%20AV-0%2F14%20%D1%83%D0%B3%D1%80%D0%BE%D0%B7-brightgreen?style=flat-square)](https://virusscan.jotti.org/ru-RU/filescanjob/w4l11hs31x)
 
 | Файл | Релиз | Результат | Дата проверки | SHA-256 | Отчёт |
 |---|---|---|---|---|---|
-| `patches-1.0.0.mpp` | `v1.0.0` | Чисто (`0/14` угроз) | 29 декабря 2026 г. в 15:27:44 GMT+1 | `62a3935a28097c83ab578217dc9702b9dfabe5116d8676b8261301d259206ee1` | [Открыть отчёт на Jotti ↗](https://virusscan.jotti.org/ru-RU/filescanjob/064xobe9a5) |
+| `patches-1.0.1.mpp` | `v1.0.1` | Чисто (`0/14` угроз) | 30 декабря 2026 г. в 14:59:00 GMT+1 | `dbc04f34548464df2a3d8b40ee2b62f70f12960f3bd3fff7b5fc766e12c21004` | [Открыть отчёт на Jotti ↗](https://virusscan.jotti.org/ru-RU/filescanjob/w4l11hs31x) |
 
 <details>
 <summary>Подробные результаты (14 антивирусов)</summary>
 
 | Антивирус | Базы | Вердикт |
 |---|---|---|
-| Avast | 29 дек. 2026 г. | Чисто |
-| BitDefender | 29 дек. 2026 г. | Чисто |
-| ClamAV | 29 дек. 2026 г. | Чисто |
-| Cyren | 29 дек. 2026 г. | Чисто |
-| Dr. Web | 29 дек. 2026 г. | Чисто |
-| eScan | 29 дек. 2026 г. | Чисто |
-| Fortinet | 29 дек. 2026 г. | Чисто |
-| G DATA | 29 дек. 2026 г. | Чисто |
-| Ikarus | 29 дек. 2026 г. | Чисто |
-| K7 AV | 29 дек. 2026 г. | Чисто |
-| Kaspersky | 29 дек. 2026 г. | Чисто |
-| Trend Micro | 27 дек. 2026 г. | Чисто |
-| VBA32 | 27 дек. 2026 г. | Чисто |
-| ZXCore | 29 дек. 2026 г. | Чисто |
+| Avast | 30 дек. 2026 г. | Чисто |
+| BitDefender | 30 дек. 2026 г. | Чисто |
+| ClamAV | 30 дек. 2026 г. | Чисто |
+| Cyren | 30 дек. 2026 г. | Чисто |
+| Dr. Web | 30 дек. 2026 г. | Чисто |
+| eScan | 30 дек. 2026 г. | Чисто |
+| Fortinet | 30 дек. 2026 г. | Чисто |
+| G DATA | 30 дек. 2026 г. | Чисто |
+| Ikarus | 30 дек. 2026 г. | Чисто |
+| K7 AV | 30 дек. 2026 г. | Чисто |
+| Kaspersky | 30 дек. 2026 г. | Чисто |
+| Trend Micro | 30 дек. 2026 г. | Чисто |
+| VBA32 | 30 дек. 2026 г. | Чисто |
+| ZXCore | 30 дек. 2026 г. | Чисто |
 
 </details>
 <!-- AV_SCAN_END -->
